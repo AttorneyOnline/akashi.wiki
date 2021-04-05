@@ -25,3 +25,7 @@ show the commands and the permission needed for them
 /bans
 
 /unban
+
+/login
+
+/logout
