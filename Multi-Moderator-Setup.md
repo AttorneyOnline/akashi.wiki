@@ -25,5 +25,5 @@ These commands are for setting up multiple moderators under the advanced authent
 <br>Adds a permission to a given user.
 
 ### /listperms
-**Usage:** `/listperms <username>`
+**Usage:** `/listperms [<username>]`
 <br>Lists all permissions of a given user. If a username is not provided, it lists the permissions of the caller.
