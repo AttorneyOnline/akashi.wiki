@@ -1,6 +1,6 @@
 * [Home](https://github.com/AttorneyOnline/akashi/wiki)
 * [Install](https://github.com/AttorneyOnline/akashi/wiki/Installation)
-* [Configuration](https://github.com/AttorneyOnline/akashi/wiki/Starting-a-Server)
+* [Configuration](https://github.com/AttorneyOnline/akashi/wiki/Configuration)
 * [Adding areas](https://github.com/AttorneyOnline/akashi/wiki/Adding-Areas)
 * [Adding custom content](https://github.com/AttorneyOnline/akashi/wiki/Adding-Custom-Content)
 * [Commands](https://github.com/AttorneyOnline/akashi/wiki/Commands)
