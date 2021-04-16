@@ -89,3 +89,8 @@ These commands are related to messages or the client's self-management.
 **Usage:** `/unshake <uid>`
 <br> **Permissions:** `MUTE`
 <br> Unshakes a client.
+
+### /afk
+**Usage:** `/afk`
+<br> **Permissions:** `NONE`
+<br> Sets the caller to AFK.
