@@ -19,7 +19,7 @@ Options that should generally always be changed prior to running the server are 
 - ⭐ **server_name**
    - The name of your server. This will be displayed on its master server listing, and will display in server messages. This should be something unique and easy to identify.
 - **motd**
-   - The "Message of the Day" for your server. This will be displayed when users first join, and can be displayed by running /motd
+   - The "Message of the Day" for your server. This will be displayed when users first join, and can be displayed by running /motd.
 - **webao_enable**
    - Toggles whether your server will accept webAO connections.
 - **webao_port**
