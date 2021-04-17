@@ -28,7 +28,7 @@ These commands are related to various kinds of roleplay actions.
 ### /notecard
 **Usage:** `/notecard <message>`
 <br> **Permissions:** `NONE`
-<br> Writes a note card in the current area. The note card is note readable until all note cards in the area are revealed by a CM.
+<br> Writes a note card in the current area. The note card is not readable until all note cards in the area are revealed by a CM.
 A message will appear to all clients in the area indicating that a note card has been written.
 
 ### /notecardreveal 
