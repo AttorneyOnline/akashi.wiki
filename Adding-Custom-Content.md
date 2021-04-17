@@ -36,3 +36,9 @@ Pursuit ~ I Want to Find the Truth (Orchestra).opus
 ```
 
 Notice how category names do not contain a file extension.
+
+### Adding backgrounds
+Backgrounds are defined in backgrounds.txt. Users can change the background to any of the backgrounds listed in this file. To add a background, add the background's name (that is, the name of its folder in base/background/) to a new line.
+
+### Adding characters
+Characters are defined in characters.txt. These will display whenever a user enters the character select screen. To add a character, add the character's name (that is, the name of its folder in base/characters/) to a new line.
