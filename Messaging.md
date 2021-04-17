@@ -6,7 +6,7 @@ These commands are related to messages or the client's self-management.
 <br> Moves a client to the target position.
 
 ### /forcepos 
-**Usage:** `/forcepos <id> <position>`
+**Usage:** `/forcepos <position> <id>`
 <br> **Permissions:** `CM`
 <br> Forces a client, or all clients in an area, to a specific position. This command can reach across areas. To target all clients in the current area, use `\*` in place of an id.
 
