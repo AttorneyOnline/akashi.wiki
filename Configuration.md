@@ -1,12 +1,41 @@
-The easiest way to get a server running is to simply download akashi, and run the executable. That's it!
+Once you have Akashi installed, you should take a moment to configure your settings. Your server configuration can be found in config/config.ini.
 
-However, it is a good idea to change a few of the configuration options by default. The main settings for the server can be changed by editing config.ini in the config folder. The following options should, in general, always be changed before you run your server.
+Options that should generally always be changed prior to running the server are marked with a ⭐.
 
-- server_name
-  - This is the name that will appear on the master server list when people start up AO. Ensure this is unique and easy to identify, because this is how people will find your server
-- server_description
-  - This shows up on the master server list once someone selects your server. It's a good idea to tell people about your server here, and maybe provide a link to your discord server or server files if you have them.
-- modpass
-  - This is the password people will use to gain access to moderator commands. If you don't change this, anyone will be able to kick and ban people from your server!
 
-Once you have edited config.ini and saved your settings, simply run akashi. If you are running akashi from your home computer, you may need to configure port forwarding. This is too broad of a topic to cover here, but simply googling "how to port forward" may help you.
+### Options
+- **advertise**
+   - Toggles whether your server will list itself on the masterserver. Set it to false to disable advertising.
+- **max_players**
+   - The maximum amount of clients that can occupy your server at the same time.
+- **ms_ip**
+   - The IP of the master server. You shouldn't change this.
+- **ms_port**
+   - The port of the master server. You shouldn't change this.
+- **port**
+   - The port that your server will listen for incoming connections on. This port should be free, open to your firewall, and forwarded on your router.
+- ⭐ **server_description**
+   - The description of your server that will be displayed on its master server listing. You can use this to tell users about your server, and provide a link to your server files or discord.
+- ⭐ **server_name**
+   - The name of your server. This will be displayed on its master server listing, and will display in server messages. This should be something unique and easy to identify.
+- **motd**
+   - The "Message of the Day" for your server. This will be displayed when users first join, and can be displayed by running /motd
+- **webao_enable**
+   - Toggles whether your server will accept webAO connections.
+- **webao_port**
+   - The port your server will listen for incoming webAO connections on. This port should be free, open to your firewall, and forwarded on your router. This cannot be the same as your regular server port.
+- **auth**
+   - The level of authorization on your server. Permitted values are "simple" and "advanced" This should only be changed by running /changeauth from within the server.
+- ⭐ **modpass**
+   - The modpass used to login as a moderator under simple authorization. This should be set to something secure.
+- **logbuffer**
+   - The amount of logged messages the server will store. If the log is not flushed before this limit is reached, the server will start deleting the oldest messages in the buffer to make room for new ones.
+- **logging**
+   - The type of logging the server will use. Permitted values are "modcall" and "full". Modcall logging will flush the server log whenever a client calls a moderator. Full logging will flush the logger every time a message is sent, logging everything in the server.
+- **maximum_statements**
+   - The maximum amount of statements a recorded testimony can have.
+### Dice
+- **max_value**
+   - The maximum number of faces a dice can have.
+- **max_dice**
+   - The maximum amount of dice that can be rolled at once.
