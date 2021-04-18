@@ -94,3 +94,18 @@ These commands are related to messages or the client's self-management.
 **Usage:** `/afk`
 <br> **Permissions:** `NONE`
 <br> Sets the caller to AFK.
+
+### /charselect
+**Usage:** `/charselect [uid]`
+<br> **Permissions:** `NONE`
+<br> Sends the caller to the char select screen. If a uid is given, and the caller has `FORCE_CHARSELECT` permissions, then the target will be forced to the char select screen.
+
+### /mutepm
+**Usage:** `/mutepm`
+<br> **Permissions:** `NONE`
+<br> Toggles whether the caller will ignore PMs.
+
+### /toggleadverts
+**Usage:** `/toggleadverts`
+<br> **Permissions:** `NONE`
+<br> Toggles whether the caller will receive `/need` advertisements.
