@@ -49,3 +49,23 @@ These commands relate to casing.
 **Usage:** `/pause`
 <br> **Permissions:** `CM`
 <br> Pauses the testimony playback.
+
+### /testimony
+**Usage:** `/testimony`
+<br> **Permissions:** `NONE`
+<br> Sends a list of the current testimony statements.
+
+### /savetestimony
+**Usage:** `/savetestimony <filename>`
+<br> **Permissions:** `NONE`
+<br> Saves the current testimony to a file server side. Requires `SAVETEST` permissions, or moderator permission with `/permitsaving`.
+
+### /loadtestimony
+**Usage:** `/loadtestimony <filename>`
+<br> **Permissions:** `CM`
+<br> Loads the given testimony.
+
+### /permitsaving
+**Usage:** `/permitsaving <uid>`
+<br> **Permissions:** `MODCHAT`
+<br> Allows the target client to save 1 testimony with `/savetestimony`.
