@@ -8,12 +8,12 @@ These commands are related to various kinds of roleplay actions.
 ### /roll
 **Usage:** `/roll [faces] [dice]`
 <br> **Permissions:** `NONE`
-<br> Rolls a dice, summing the results.
+<br> Rolls a dice, sending the results.
 
 ### /rollp
 **Usage:** `/rollp [faces] [dice]`
 <br> **Permissions:** `NONE`
-<br> Rolls a dice, summing the results. The results are private to the roller.
+<br> Rolls a dice, sending the results. The results are private to the roller.
 
 ### /timer
 **Usage:** `/timer [<timer>] [<hh>:<mm>:<ss>|start|pause OR stop|hide OR unset]`
