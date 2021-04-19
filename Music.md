@@ -21,3 +21,8 @@ These commands are related to music.
 **Usage:** `/currentmusic`
 <br> **Permissions:** `NONE`
 <br> Returns the currently playing music in the area, and who played it.
+
+### /togglemusic
+**Usage:** `/togglemusic`
+<br> **Permissions:** `CM`
+<br> Toggles whether music is allowed to be played in the area. CM users can still play music normally.
