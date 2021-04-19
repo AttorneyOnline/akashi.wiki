@@ -109,3 +109,13 @@ These commands are related to messages or the client's self-management.
 **Usage:** `/toggleadverts`
 <br> **Permissions:** `NONE`
 <br> Toggles whether the caller will receive `/need` advertisements.
+
+### /charcurse
+**Usage:** `/charcurse <uid> [character1,character2,...]`
+<br> **Permissions:** `MUTE`
+<br> Restricts a target client into only being able to switch between a set of characters. If no characters are given, the client is locked to only their current character. Characters must be given in a comma-separated list.
+
+### /uncharcurse
+**Usage:** `/uncharcurse <uid>`
+<br> **Permissions:** `MUTE`
+<br> Uncharcurses a target client, allowing them to switch normally again.
