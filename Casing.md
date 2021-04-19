@@ -48,7 +48,7 @@ These commands relate to casing.
 ### /pause
 **Usage:** `/pause`
 <br> **Permissions:** `CM`
-<br> Pauses the testimony playback.
+<br> Pauses the testimony playback. This also removes the "Testimony" effect from the top left of the viewport.
 
 ### /testimony
 **Usage:** `/testimony`
