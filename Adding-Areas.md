@@ -26,3 +26,6 @@ You can add and configure different areas in your server in areas.ini. The basic
 - **force_immediate**
    - Toggles immediate text processing in the area. Set to true to force all text to play regardless of pre-animations.
    - Default value: `false`.
+- **toggle_music**
+   - Toggles whether music is playable in the area. CM users can still play music as normal. Set to false to disable music playing.
+   - Default value: `true`.
