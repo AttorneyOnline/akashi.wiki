@@ -34,6 +34,8 @@ Options that should generally always be changed prior to running the server are 
    - The type of logging the server will use. Permitted values are "modcall" and "full". Modcall logging will flush the server log whenever a client calls a moderator. Full logging will flush the logger every time a message is sent, logging everything in the server.
 - **maximum_statements**
    - The maximum amount of statements a recorded testimony can have.
+- **multiclient_limit**
+   - The maximum amount of simultaneous connections a remote IP can make.
 ### Dice
 - **max_value**
    - The maximum number of faces a dice can have.
