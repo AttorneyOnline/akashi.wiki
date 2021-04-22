@@ -29,6 +29,6 @@ You can add and configure different areas in your server in areas.ini. The basic
 - **toggle_music**
    - Toggles whether music is playable in the area. CM users can still play music as normal. Set to false to disable music playing.
    - Default value: `true`.
-- **shownames_allowed*
+- **shownames_allowed**
    - Toggles whether shownames are allowed. If false, the character's showname must be left default.
    - Default value: `true`.
