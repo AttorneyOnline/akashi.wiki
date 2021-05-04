@@ -119,3 +119,13 @@ These commands are related to messages or the client's self-management.
 **Usage:** `/uncharcurse <uid>`
 <br> **Permissions:** `MUTE`
 <br> Uncharcurses a target client, allowing them to switch normally again.
+
+### /a
+**Usage:** `/a <area> <message>`
+<br> **Permissions:** `NONE`
+<br> Sends a message to an area the caller is a CM in.
+
+### /s
+**Usage:** `/s <message>`
+<br> **Permissions:** `NONE`
+<br> Sends a message to all areas the caller is a CM in.
