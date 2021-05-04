@@ -1,9 +1,9 @@
 These commands are related to server authentication and setting up multiple moderators.
 
 ### /login
-**Usage:** `/login <password> OR /login <username> <password>`
+**Usage:** `/login`
 <br> **Permissions:** `NONE`
-<br> Logs a user in as a moderator. If the server is in simple authentication mode, then the modpass set in config.ini must be given. If the server is in advanced authentication mode, then the username and password of a moderator user must be given.
+<br> Enters the login prompt to login as a moderator. The next OOC message the caller sends will be interpreted as the login attempt. In simple auth, the modpass must be sent. In advanced auth, the username and password must be sent. After any login attempt, successful or failed, the caller will exit the login prompt, and will send messages as normal.
 
 ### /changeauth
 **Usage:** `/changeauth`
