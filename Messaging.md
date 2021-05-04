@@ -129,3 +129,8 @@ These commands are related to messages or the client's self-management.
 **Usage:** `/s <message>`
 <br> **Permissions:** `NONE`
 <br> Sends a message to all areas the caller is a CM in.
+
+### /firstperson
+**Usage:** `/firstperson`
+<br> **Permissions:** `NONE`
+<br> Toggles whether the caller's messages will be sent in first person mode.
