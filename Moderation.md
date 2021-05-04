@@ -101,3 +101,9 @@ These commands are related to the moderation and administration of the server.
 <br> **Usage:** `/allowiniswap`
 <br> **Permissions:** `CM`
 <br> Toggles whether iniswaps are allowed in the current area.
+
+### /kickuid
+**Aliases:** `/kick_uid`
+<br> **Usage:** `/kickuid <uid> <reason>`
+<br> **Permissions:** `KICK`
+<br> Kicks a specific client from the server with the specified reason. This command only kicks the client with the corresponding UID, and will not kick multiclients.
