@@ -11,6 +11,7 @@ Akashi includes a number of commands, which can be used in the out-of-character 
 * ANNOUNCE
 * MODCHAT
 * MUTE
+* BYPASS_LOCKS
 * SUPER
 
 All clients are able to use commands requiring `NONE` permissions. Under simple authentication mode, any client that logs in with the severs modpass will have `SUPER` permissions, giving them access to all server commands. Under advanced authentication, however, moderators can be given only certain permissions, restricting what commands they have access to. For example, a server owner could give a moderator the ability to kick with the `KICK` permission, but not the ability to ban.
