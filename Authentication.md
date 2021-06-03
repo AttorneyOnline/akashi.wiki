@@ -44,3 +44,8 @@ These commands are related to server authentication and setting up multiple mode
 **Usage:** `/logout`
 <br> **Permissions:** `NONE`
 <br> Logs a user out as a moderator.
+
+### /changepass
+**Usage:** `/changepass [username] <password>`
+<br> **Permissions:** `NONE`
+<br> Changes the caller's password, if logged in as a moderator. If the caller has SUPER permissions, the username of the password to change can be specified.
