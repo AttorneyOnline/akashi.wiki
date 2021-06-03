@@ -40,6 +40,8 @@ Options that should generally always be changed prior to running the server are 
    - The maximum amount of characters that can be sent in an IC or OOC message.
 - **message_floodguard**
    - The minimum time in milliseconds after an IC message is sent, before a new IC message can be sent.
+- **asset_url**
+   - The URL of your server's remote asset repository.
 ### Dice
 - **max_value**
    - The maximum number of faces a dice can have.
@@ -52,3 +54,5 @@ Options that should generally always be changed prior to running the server are 
    - The URL of the Discord webhook to post to.
 - **webhook_sendfile**
    - Whether the Discord modcall webhook will also attach a file containing the last IC messages logged in the area.
+- **webhook_content**
+   - Additional text to be sent along with the Discord webhook.
