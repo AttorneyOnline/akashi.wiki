@@ -21,9 +21,9 @@ These commands are related to the moderation and administration of the server.
 <br> Lists the currently logged in moderators on the server.
 
 ### /ban
-**Usage:** `/ban <ipid> <"reason"> <"duration">`
+**Usage:** `/ban <ipid> <duration> <reason>`
 <br> **Permissions:** `BAN`
-<br> Bans a client from the server, severing their connection and preventing them from returning. Both the reason and duration must be given in quotes. The duration can either be "perma" for a permanent ban, or given in the format "YYyWWwDDdHHhMMmSSs" to mean a YY years, WW weeks, DD days, HH hours, MM minutes and SS seconds long ban. Any of these may be left out, for example, "1h30m" for a 1.5 hour long ban.
+<br> Bans a client from the server, severing their connection and preventing them from returning. Both the reason and duration must be given in quotes. The duration can either be `perma` for a permanent ban, or given in the format `YYyWWwDDdHHhMMmSSs` to mean a YY years, WW weeks, DD days, HH hours, MM minutes and SS seconds long ban. Any of these may be left out, for example, `1h30m` for a 1.5 hour long ban.
 
 ### /unban
 **Usage:** `/unban <id>`
