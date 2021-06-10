@@ -56,3 +56,18 @@ Options that should generally always be changed prior to running the server are 
    - Whether the Discord modcall webhook will also attach a file containing the last IC messages logged in the area.
 - **webhook_content**
    - Additional text to be sent along with the Discord webhook.
+### Password
+- **password_requirements**
+   - Toggles whether password requirements are enforced.
+- **pass_min_length**
+   - The minimum length passwords must be.
+- **pass_max_length**
+   - The maximum length passwords can be. Set to 0 for unlimited length.
+- **pass_required_mix_case**
+   - Toggles whether passwords must have both uppercase and lowercase letters.
+- **pass_required_numbers**
+   - Toggles whether passwords must contain numbers.
+- **pass_required_special**
+   - Toggles whether passwords must contain special characters.
+- **pass_can_contain_username**
+   - Toggles whether passwords can contain the user's username.
