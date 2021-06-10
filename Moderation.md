@@ -107,3 +107,8 @@ These commands are related to the moderation and administration of the server.
 <br> **Usage:** `/kickuid <uid> <reason>`
 <br> **Permissions:** `KICK`
 <br> Kicks a specific client from the server with the specified reason. This command only kicks the client with the corresponding UID, and will not kick multiclients.
+
+### /updateban
+**Usage:** `/updateban <ban id> <field> <updated info>`
+<br> **Permissions:** `BAN`
+<br> Updates the ban with the specified ban ID. <field> is either `duration` or `reason` and <updated info> is the info to change the field to.
