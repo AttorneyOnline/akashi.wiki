@@ -1,4 +1,5 @@
 Once you have Akashi installed, you should take a moment to configure your settings. Your server configuration can be found in config/config.ini.
+Optionally, you can enable the Webhook Support for Akashi in config/discord.ini.
 
 Options that should generally always be changed prior to running the server are marked with a ⭐.
 
@@ -47,15 +48,7 @@ Options that should generally always be changed prior to running the server are 
    - The maximum number of faces a dice can have.
 - **max_dice**
    - The maximum amount of dice that can be rolled at once.
-### Discord
-- **webhook_enabled**
-   - Toggles whether the Discord modcall webhook is enabled.
-- **webhook_url**
-   - The URL of the Discord webhook to post to.
-- **webhook_sendfile**
-   - Whether the Discord modcall webhook will also attach a file containing the last IC messages logged in the area.
-- **webhook_content**
-   - Additional text to be sent along with the Discord webhook.
+
 ### Password
 - **password_requirements**
    - Toggles whether password requirements are enforced.
@@ -71,3 +64,25 @@ Options that should generally always be changed prior to running the server are 
    - Toggles whether passwords must contain special characters.
 - **pass_can_contain_username**
    - Toggles whether passwords can contain the user's username.
+
+### Discord
+- **webhook_enabled**
+   - Enables the Discord Webhook Integration
+- **webhook_modcall_enabled**
+   - Enables the modcall webhook to post a message when a modcall is made.
+- **webhook_modcall_url**
+   - The URL of the modcall webhook. Must contain the webhook ID and token.
+- **webhook_modcall_content**
+   - Optional text. Usually for adding tags for roles. Ensure the format is <@&[RoleID]>.
+- **webhook_modcall_sendfile**
+   - Attaches a logfile of the area to the modcall webhook.
+- **webhook_ban_enabled**
+   - Enables the ban webhook.
+- **webhook_ban_url**
+   - The URL of the ban discord webhook to send messages to. Must contain the webhook ID and token.
+- **webhook_uptime_enabled**
+   - Enables Uptime Webhook.
+- **webhook_uptime_time**
+   - The time between message posting. Time is in minutes. The default value is 60 minutes.
+- **webhook_uptime_url**
+   - The URL of the Uptime Webhook. Must contain the webhook ID and token.
