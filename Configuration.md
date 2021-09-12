@@ -1,4 +1,5 @@
 Once you have Akashi installed, you should take a moment to configure your settings. Your server configuration can be found in config/config.ini.
+
 Optionally, you can enable the Webhook Support for Akashi in config/discord.ini.
 
 Options that should generally always be changed prior to running the server are marked with a ⭐.
