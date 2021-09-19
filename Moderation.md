@@ -112,3 +112,8 @@ These commands are related to the moderation and administration of the server.
 **Usage:** `/updateban <ban id> <field> <updated info>`
 <br> **Permissions:** `BAN`
 <br> Updates the ban with the specified ban ID. <field> is either `duration` or `reason` and <updated info> is the info to change the field to.
+
+### /clearcm
+**Usage:** `/clearcm`
+<br> **Permissions:** `KICK`
+<br> Removes all CMs from the current area.
