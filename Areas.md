@@ -84,3 +84,18 @@ These commands relate to area management.
 **Usage:** `/judgelog`
 <br> **Permissions:** `CM`
 <br> Sends the last 10 judge actions in an area.
+
+### /togglemessage
+**Usage:** `/togglemessage`
+<br> **Permissions:** `CM`
+<br> Toggles wether the client shows the area message when joining the current area.
+
+### /clearmessage
+**Usage:** `/clearmessage`
+<br> **Permissions:** `CM`
+<br> Clears the areas message and disables automatic sending.
+
+### /areamessage
+**Usage:** `/areamessage [Message]`
+<br> **Permissions:** `CM`
+<br> Returns the area message in OOC. Doubles to set the current area message.
