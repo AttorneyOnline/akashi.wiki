@@ -2,4 +2,4 @@
 The goal of this wiki is to serve as a detailed guide on both the usage and internal workings of akashi.
 
 This Wiki will always refer to the latest version of Akashi!<br /> 
-You can find the latest release on the release page: https://github.com/AttorneyOnline/akashi/releases
+You can find the latest release on the [Release page](https://github.com/AttorneyOnline/akashi/releases).
