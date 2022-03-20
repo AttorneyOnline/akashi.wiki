@@ -80,8 +80,8 @@ These commands are related to the moderation and administration of the server.
 <br> **Permissions:** `MODCHAT`
 <br> Toggles whether sending IC messages purely of blank spaces is allowed.
 
-### /getbaninfo
-**Usage:** `/getbaninfo <banid> OR {banid|ipid|hdid} {"banid"|"ipid"|"hdid"}`
+### /baninfo
+**Usage:** `/baninfo <banid> OR {banid|ipid|hdid} {"banid"|"ipid"|"hdid"}`
 <br> **Permissions:** `BAN`
 <br> Looks up info on a given ban, returning all results matching a given banid, ipid, or hdid. This can either be done by supplying a banid, or supplying an ID and then specifying the type.
 
