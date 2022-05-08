@@ -1,7 +1,7 @@
 These commands are related to various kinds of roleplay actions.
 
-### /flip
-**Usage:** `/flip`
+### /coinflip
+**Usage:** `/coinflip`
 <br> **Permissions:** `NONE`
 <br> Flips a coin, returning heads or tails.
 
