@@ -88,7 +88,7 @@ These commands relate to area management.
 ### /togglemessage
 **Usage:** `/togglemessage`
 <br> **Permissions:** `CM`
-<br> Toggles wether the client shows the area message when joining the current area.
+<br> Toggles whether the client shows the area message when joining the current area.
 
 ### /clearmessage
 **Usage:** `/clearmessage`
