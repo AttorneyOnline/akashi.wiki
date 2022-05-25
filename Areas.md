@@ -75,6 +75,11 @@ These commands relate to area management.
 <br> **Permissions:** `BGLOCK`
 <br> Unlocks the background of the current area, allowing it to be changed.
 
+### /ignorebglist
+**Usage:** `/ignorebglist`
+<br> **Permissions:** `CM` or `IGNORE_BGLIST`
+<br> Toggles whether the BG list is ignored in an area.
+
 ### /status
 **Usage:** `/status {idle|rp|casing|looking-for-players OR lfp|recess|gaming}`
 <br> **Permissions:** `NONE`
