@@ -77,7 +77,7 @@ These commands relate to area management.
 
 ### /ignorebglist
 **Usage:** `/ignorebglist`
-<br> **Permissions:** `CM` or `IGNORE_BGLIST`
+<br> **Permissions:** `IGNORE_BGLIST`
 <br> Toggles whether the BG list is ignored in an area.
 
 ### /status
