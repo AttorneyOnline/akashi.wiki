@@ -32,3 +32,9 @@ You can add and configure different areas in your server in areas.ini. The basic
 - **shownames_allowed**
    - Toggles whether shownames are allowed. If false, the character's showname must be left default.
    - Default value: `true`.
+- **ignore_bglist**
+   - Toggles whether the BG list is ignored in this area. If false, users can only set backgrounds from the `backgrounds.txt` config file.
+   - Default value: `false`.
+- **jukebox_enabled**
+   - Toggles whether the jukebox is enabled. If false, the jukebox is disabled in this area unless a CM or mod enables it.
+   - Default value: `false`.
