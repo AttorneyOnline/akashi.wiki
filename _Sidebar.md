@@ -2,6 +2,8 @@
 * [Install](https://github.com/AttorneyOnline/akashi/wiki/Installation)
 * [Configuration](https://github.com/AttorneyOnline/akashi/wiki/Configuration)
    * [Discord Webhook](https://github.com/AttorneyOnline/akashi/wiki/DiscordWebhook)
+   * [Command Extensions](https://github.com/AttorneyOnline/akashi/wiki/Command-Extensions)
+   * [User Roles](https://github.com/AttorneyOnline/akashi/wiki/User-Roles)
 * [Adding areas](https://github.com/AttorneyOnline/akashi/wiki/Adding-Areas)
 * [Adding custom content](https://github.com/AttorneyOnline/akashi/wiki/Adding-Custom-Content)
 * [Commands](https://github.com/AttorneyOnline/akashi/wiki/Commands)
@@ -12,3 +14,4 @@
    * [Messaging](https://github.com/AttorneyOnline/akashi/wiki/Messaging)
    * [Casing](https://github.com/AttorneyOnline/akashi/wiki/Casing)
    * [Music](https://github.com/AttorneyOnline/akashi/wiki/Music)
+* [Update Information](https://github.com/AttorneyOnline/akashi/wiki/Update-Information)
