@@ -23,4 +23,5 @@ The config file looks is structured like this :
    - The time between message posting. Time is in minutes. The default value is 60 minutes.
 - **webhook_uptime_url**
    - The URL of the Uptime Webhook. Must contain the webhook ID and token.
-
+- **webhook_color**
+   - The color code for the webhook. Allows customization of the color used in the embeed.
