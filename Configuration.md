@@ -7,14 +7,8 @@ Options that should generally always be changed prior to running the server are 
 
 
 ### Options
-- **advertise**
-   - Toggles whether your server will list itself on the masterserver. Set it to false to disable advertising.
 - **max_players**
    - The maximum amount of clients that can occupy your server at the same time.
-- **ms_ip**
-   - The IP of the master server. You shouldn't change this.
-- **ms_port**
-   - The port of the master server. You shouldn't change this.
 - **port**
    - The port that your server will listen for incoming connections on. This port should be free, open to your firewall, and forwarded on your router.
 - ⭐ **server_description**
@@ -45,6 +39,17 @@ Options that should generally always be changed prior to running the server are 
    - The minimum time in milliseconds after an IC message is sent, before a new IC message can be sent.
 - **asset_url**
    - The URL of your server's remote asset repository.
+
+### Advertiser
+- **advertise**
+   - Whether or not the server should appear on the master server.
+- **debug**
+   - Whether the advertiser prints additional debug info 
+- **ms_ip**
+   - The IP address of the master server. Unless something happens to the default one, you shouldn't change this.
+- **hostname**
+   - Optional hostname of your server. Can either be an IP or a DNS name. Disables automatic IP detection of ms3.
+
 ### Dice
 - **max_value**
    - The maximum number of faces a dice can have.
