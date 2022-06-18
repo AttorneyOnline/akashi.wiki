@@ -31,9 +31,9 @@ These commands are related to server authentication and setting up multiple mode
 <br> Lists all users in the server's database.
 
 ### /listperms
-**Usage:** `/listperms [<username>]`
+**Usage:** `/listperms [<role>]`
 <br> **Permissions:** `NONE`
-<br> Lists all permissions of a given user. If a username is not provided, it lists the permissions of the caller.
+<br> Lists all permissions of a given role. If a role is not provided, it lists the permissions of the caller.
 
 ### /logout
 **Usage:** `/logout`
