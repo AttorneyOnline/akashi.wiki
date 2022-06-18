@@ -1,6 +1,6 @@
 Akashi includes a number of commands, which can be used in out-of-character chat. Commands work on a permission-based system, and clients will be able to use whatever commands they have permissions for. The permissions are:
 
-To give a user permission besides `NONE` or `CM`, they will need login into an account that is a member of a role that has the required permissions.<br>
+To give a user permission besides `NONE`, which is the default permission, or `CM`, which is assigned to an area owner, they will need login into an account that is a member of a role that has the required permissions.<br>
 Configuring roles can be done in the `acl_roles.ini` configuration file. A command to do this inside your AO-Client will be added in the future.
 
 ***
