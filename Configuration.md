@@ -13,5 +13,5 @@ More information under [Command Extensions](https://github.com/AttorneyOnline/ak
 To take advantage of the role system introduced in Akashi 1.7, you can configure new roles and change permissions of existing ones in `acl_roles.ini` <br>
 More information under [User Roles](https://github.com/AttorneyOnline/akashi/wiki/User-Roles)
 
-Looking for a brief summary what you need to check when updating to a new version?
+Looking for a brief summary what you need to check when updating to a new version?<br>
 We got you covered at [Update Information](https://github.com/AttorneyOnline/akashi/wiki/Update-Information)
