@@ -24,7 +24,7 @@ Your music.json is structured like this:
       "songs":[
          {
             "name":"Announce The Truth (AJ).opus",
-            "length":.1,
+            "length":-1,
             "realname":
          }
       ]
