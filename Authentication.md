@@ -30,11 +30,6 @@ These commands are related to server authentication and setting up multiple mode
 <br> **Permissions:** `MODIFY_USERS`
 <br> Lists all users in the server's database.
 
-### /addperm
-**Usage:** `/addperm <username> <permission>`
-<br> **Permissions:** `MODIFY_USERS`
-<br> Adds a permission to a given user.
-
 ### /listperms
 **Usage:** `/listperms [<username>]`
 <br> **Permissions:** `NONE`
