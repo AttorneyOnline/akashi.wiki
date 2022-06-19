@@ -38,3 +38,9 @@ You can add and configure different areas in your server in areas.ini. The basic
 - **jukebox_enabled**
    - Toggles whether the jukebox is enabled. If false, the jukebox is disabled in this area unless a CM or mod enables it.
    - Default value: `false`.
+- **wtce_enabled**
+   - Toggles whether the Witness Testimony/Cross Examination animations are enabled. If false, the animations are blocked and the user is informed via OOC.
+   - Default value: `true`.
+- **shouts_enabled**
+   - Toggles whether shouts are enabled. If false, the animations are blocked and the user is informed via OOC.
+   - Default value: `true`.
