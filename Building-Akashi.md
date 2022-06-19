@@ -1,6 +1,6 @@
 # Build Instructions
 If you are unable to use either CI or release builds, you can compile akashi yourself.<br>
-Akashi requires Qt >= 5.10, and Qt websockets. Please check if your distro supports the minimum requirements.
+Akashi requires Qt >= 5.10, and Qt websockets. Please ensure that your distro supports the minimum requirements.
 
 ***
 
