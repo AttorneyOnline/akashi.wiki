@@ -36,6 +36,8 @@ Options that should generally always be changed prior to running the server are 
 - **asset_url**
    - The URL of your server's remote asset repository.
 
+***
+
 ### Advertiser
 - **advertise**
    - Whether or not the server should appear on the master server.
@@ -46,11 +48,15 @@ Options that should generally always be changed prior to running the server are 
 - **hostname**
    - Optional hostname of your server. Can either be an IP or a DNS name. Disables automatic IP detection of ms3.
 
+***
+
 ### Dice
 - **max_value**
    - The maximum number of faces a dice can have.
 - **max_dice**
    - The maximum amount of dice that can be rolled at once.
+
+***
 
 ### Password
 - **password_requirements**
