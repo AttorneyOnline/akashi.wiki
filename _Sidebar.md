@@ -1,5 +1,6 @@
 * [Home](https://github.com/AttorneyOnline/akashi/wiki)
 * [Install](https://github.com/AttorneyOnline/akashi/wiki/Installation)
+* [Building Akashi](https://github.com/AttorneyOnline/akashi/wiki/Installation)
 * [Configuration Index](https://github.com/AttorneyOnline/akashi/wiki/Configuration)
    * [Main Configuration](https://github.com/AttorneyOnline/akashi/wiki/Main-Configuration)
    * [Discord Webhook](https://github.com/AttorneyOnline/akashi/wiki/DiscordWebhook)
