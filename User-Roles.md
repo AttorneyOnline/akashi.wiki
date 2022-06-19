@@ -52,7 +52,7 @@ MODIFY_USERS|modify_users|Permission to modify another user account
 GLOBAL_TIMER|global_timer|Permission to edit the server's global timer.
 EVI_MOD|modify_evidence|Permission to overwrite an areas evidence mode without being CM
 MOTD|motd|Permission to edit the server's motto of the day.
-ANNOUNCE|announcer
+ANNOUNCE|announcer|Permissions to allow server-wide announcements through the OOC chat.
 MODCHAT|chat_moderator|Permission to use the servers moderator chat.
 MUTE|mute|Permission to mute another client.
 BYPASS_LOCKS|bypass_locks|Permission to bypass the area locks, allowing you to enter locked areas.
