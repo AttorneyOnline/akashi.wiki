@@ -11,14 +11,4 @@ First, ensure you have both Qt5 and Qt5-websockets. You can do this from your di
 
 
 ***
-
-Note that due to Linux package differences you may need to build Akashi yourself on Distros using different Qt-Versions.
-<br>Akashi requires Qt >= 5.10, and Qt websockets
-
-**Ubuntu 20.04/22.04** - Ubuntu 18.04 or older are not supported.
-```
-   sudo apt install build-essential qt5-default libqt5websockets5-dev
-   git clone https://github.com/AttorneyOnline/akashi
-   cd akashi
-   qmake && make
-```
+Should you be unable to run the release versions head over to the [Building Akashi](https://github.com/AttorneyOnline/akashi/wiki/Installation) page for instructions for the most common distributions and operating systems.
