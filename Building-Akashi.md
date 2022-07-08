@@ -24,3 +24,14 @@ To make code updates easy we advise using Git, you can always download the sourc
    cd akashi
    qmake-qt5 && make
 ```
+
+***
+
+### Gentoo Linux
+```
+   sudo emerge -av1 dev-qt/qtwebsockets dev-qt/qtsql dev-qt/qtchooser dev-qt/qtcore
+   git clone https://github.com/AttorneyOnline/akashi
+   cd akashi
+   qmake -qt=qt5
+   make
+```
