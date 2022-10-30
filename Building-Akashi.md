@@ -41,7 +41,7 @@ To make code updates easy we advise using Git, you can always download the sourc
 ### Arch Linux/ Manjaro
 
 ```
-   pamac install qt5-base qt5-websockets
+   pacman install qt5-base qt5-websockets
    git clone https://github.com/AttorneyOnline/akashi
    cd akashi
    qmake && make
