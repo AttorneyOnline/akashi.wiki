@@ -5,6 +5,12 @@ These commands are related to music.
 <br> **Permissions:** `CM`
 <br> Plays an audio file. If the file is a local file, then the filename (and the path, if it is outside of base/sounds/music/) must be provided. If it is a remote file to be streamed, then a URL to the file must be provided.
 
+### /play_ambience
+**Aliases:** `/playambience`, `/playa`
+**Usage:** `/play_ambience <filename|URL>`
+<br> **Permissions:** `CM`
+<br> Plays an audio file in the second "ambience" channel. If the file is a local file, then the filename (and the path, if it is outside of base/sounds/music/) must be provided. If it is a remote file to be streamed, then a URL to the file must be provided.
+
 ### /blockdj
 **Aliases:** `/block_dj`
 <br> **Usage:** `/blockdj <uid>`
