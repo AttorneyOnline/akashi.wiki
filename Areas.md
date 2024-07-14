@@ -65,6 +65,11 @@ These commands relate to area management.
 <br> **Permissions:** `NONE`
 <br> Changes the background of the current area to the one specified.
 
+### /side
+<br> **Usage:** `/side <side>` or `/side`
+<br> **Permissions:** `NONE`
+<br> Locks the background's side of the current area to the one specified. If blank, unlocks the background's side.
+
 ### /bglock
 **Usage:** `/bglock`
 <br> **Permissions:** `BGLOCK`
