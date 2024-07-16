@@ -11,7 +11,7 @@ To make code updates easy we advise using Git, you can always download the sourc
    sudo apt install build-essential qt5-default libqt5websockets5-dev
    git clone https://github.com/AttorneyOnline/akashi
    cd akashi
-   qmake && make
+   qmake project-akashi.pro && make
 ```
 
 ***
@@ -21,7 +21,7 @@ To make code updates easy we advise using Git, you can always download the sourc
    sudo apt install build-essential qtbase5-dev qt5-qmake qttools5-dev qttools5-dev-tools libqt5websockets5-dev
    git clone https://github.com/AttorneyOnline/akashi
    cd akashi
-   qmake && make
+   qmake project-akashi.pro && make
 ```
 
 ***
@@ -33,7 +33,7 @@ To make code updates easy we advise using Git, you can always download the sourc
    sudo zypper install --type pattern devel_C_C++ devel_qt5
    git clone https://github.com/AttorneyOnline/akashi
    cd akashi
-   qmake-qt5 && make
+   qmake-qt5 project-akashi.pro && make
 ```
 
 ***
@@ -44,7 +44,7 @@ To make code updates easy we advise using Git, you can always download the sourc
    pacman install qt5-base qt5-websockets
    git clone https://github.com/AttorneyOnline/akashi
    cd akashi
-   qmake && make
+   qmake project-akashi.pro && make
 ```
 
 ***
@@ -54,6 +54,6 @@ To make code updates easy we advise using Git, you can always download the sourc
    sudo emerge -av1 dev-qt/qtwebsockets dev-qt/qtsql dev-qt/qtchooser dev-qt/qtcore
    git clone https://github.com/AttorneyOnline/akashi
    cd akashi
-   qmake -qt=qt5
+   qmake -qt=qt5 project-akashi.pro
    make
 ```
