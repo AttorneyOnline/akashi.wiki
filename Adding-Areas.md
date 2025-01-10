@@ -44,3 +44,6 @@ You can add and configure different areas in your server in areas.ini. The basic
 - **shouts_enabled**
    - Toggles whether shouts are enabled. If false, the animations are blocked and the user is informed via OOC.
    - Default value: `true`.
+- **playcmd_enabled**
+   - Toggles whether /play can be used by anyone or only CMs.
+   - Default value: `false`. (only CMs)
